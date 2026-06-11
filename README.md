@@ -137,4 +137,4 @@ npm install
 # Start the Next.js development server
 npm run dev
 ```
-Open [http://localhost:3000](http://localhost:3000) in your web browser to access the EchoScribe portal!
+Open [http://localhost:3000](http://localhost:3000) in your web browser to access the EchoScribe porta
